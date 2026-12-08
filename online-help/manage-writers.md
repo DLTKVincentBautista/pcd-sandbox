@@ -1,0 +1,3 @@
+# Manage Writers
+
+Use the Manage Writers screen to add, edit, and retire writers, assign them to topics, and make sure no one is hoarding all the semicolons. You can also reassign a writer who keeps typing "teh" and adjust the coffee-to-commit ratio for the entire team.
