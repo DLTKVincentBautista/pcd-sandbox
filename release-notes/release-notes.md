@@ -5,3 +5,8 @@ This is placeholder text for the 2026.4.2 release. Welcome to the training exerc
 ## Software Issues Resolved
 
 ### Writer Management
+
+* **Defect 1**: Writer too busy.
+* **Defect 2**: Writer has no work-life balance.
+* **Defect 3**: Writer does not sleep.
+* **Defect 4**: Writer treats AI as a real person.
